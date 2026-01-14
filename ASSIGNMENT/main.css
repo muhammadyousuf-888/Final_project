@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+* {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.main {
+    height: 450px;
+    width: 300px;
+    background-color: lightsalmon;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10%;
+    box-shadow: 20px 18px 10px -6px rgba(0,0,0,0.54);
+    -webkit-box-shadow: 20px 18px 10px -6px rgba(0,0,0,0.54);
+    -moz-box-shadow: 20px 18px 10px -6px rgba(0,0,0,0.54);
+}
+.img{
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.socials {
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+}
+button{
+    border: none;
+    width: 100px;
+    height: 40px;
+    border-radius: 10px;
+    background-color: red;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s step-end;
+}
+button:hover{
+    background-color: black;
+}
+button:active{
+    scale: 2;
+}
+#toggle:checked ~.main{
+    display: none;
+}
+#toggle:checked ~.open {
+    display: block;
+}
+.open{
+    display: none;
+}
+#toggle:checked ~.close {
+    display: none;
+}
+#toggle {
+    display: none;
+}

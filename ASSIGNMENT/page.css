@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #f4f4f4;
+    text-align: center;
+}
+
+.container {
+    padding: 20px;
+}
+
+#p-table{
+    display: grid; 
+    grid-template-columns: repeat(18, 1fr);  
+    gap: 5px;
+    max-width: 100%;
+    margin: auto; 
+    padding: 10px; 
+}
+.element{
+    padding: 8px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.element:hover{
+    transform: scale(1.1);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+.atomic-number{
+    font-size: 10px;
+    text-align: left;
+}
+.symbol{
+    font-size: 23px;
+    font-weight: bold;
+}
+.name {
+    font-size: 12px;
+}
+
+.mass {
+    font-size: 10px;
+}
+.metal {
+    background-color: #ffd966;
+}
+
+.nonmetal {
+    background-color: #9fc5e8;
+}
+
+.noble-gas {
+    background-color: #b6d7a8;
+}
